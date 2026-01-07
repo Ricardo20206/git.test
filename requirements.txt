@@ -1,0 +1,14 @@
+# Dépendances principales
+# Aucune dépendance externe nécessaire pour le moment
+
+
+
+
+
+
+
+
+
+
+
+
